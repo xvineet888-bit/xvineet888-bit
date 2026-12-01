@@ -92,16 +92,27 @@ A computer vision application designed for facial identification using image-bas
 
 ---
 
-### 🎓 Smart College Attendance & Analytics System
+### 🎓 Smart Attendance Management System
 
-An academic project designed to simplify digital attendance management and provide meaningful attendance analytics.
+A comprehensive full-stack academic management platform designed to streamline college attendance, automate administrative tasks, and provide real-time attendance analytics through interactive, role-based dashboards.
 
 **Key Features:**
-- Digital attendance management
-- Attendance monitoring
-- Data visualization and analytics
+- Secure OTP-based and voice-assisted attendance
+- Dedicated admin, teacher and student dashboards
+- Interactive attendance analytics and defaulter reports
+- Student leave applications with proof uploads and approval management
+- Exam scheduling and digital admit card generation
+- Digital student ID cards with QR codes
+- Bulk student registration through CSV
+- Modern responsive UI with light and dark modes
+- Role-based authentication and enhanced security
+- Progressive Web App (PWA) support
 
-**Tech Stack:** PHP, MySQL, JavaScript, Chart.js
+**Tech Stack:** PHP, MySQL, JavaScript, HTML5, CSS3, Chart.js, Web Speech API
+
+[💻 Source Code](https://github.com/xvineet888-bit/Smart-Attendance-Management-System)
+
+---
 
 ## 📌 Areas of Interest
 
