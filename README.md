@@ -40,6 +40,7 @@ I'm a Computer Science student passionate about building practical, user-focused
 
 ## 🚀 Featured Projects
 
+
 ### 🍱 MealMate
 
 A web platform connecting users with local tiffin service providers and home cooks, making it easier to discover affordable and convenient meal services.
@@ -50,7 +51,10 @@ A web platform connecting users with local tiffin service providers and home coo
 - Pricing comparison
 - User-friendly interface
 
-[🌐 Live Demo](https://meal-mate-mu-six.vercel.app/)
+[🌐 Live Demo](https://meal-mate-mu-six.vercel.app/) | [💻 Source Code](https://github.com/xvineet888-bit/MealMate)
+
+---
+
 
 ---
 
