@@ -2,6 +2,7 @@
 # Hi, I'm Vineet Yadav 👋
 
 ### Computer Science Student | Full-Stack Developer | Python Developer
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://vineet-portfolio-two.vercel.app/)
 
 I'm a Computer Science student passionate about building practical, user-focused software applications. My interests include full-stack web development, computer vision, database management, and solving real-world problems through technology.
 
@@ -53,7 +54,6 @@ A web platform connecting users with local tiffin service providers and home coo
 
 [🌐 Live Demo](https://meal-mate-mu-six.vercel.app/) | [💻 Source Code](https://github.com/xvineet888-bit/MealMate)
 
----
 
 
 ---
@@ -124,9 +124,10 @@ A comprehensive full-stack academic management platform designed to streamline c
 
 ## 📫 Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://vineet-portfolio-two.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vineet18/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xvineet888-bit)
 
 ---
 
-⭐ Explore my repositories to learn more about my projects and development journey.
+⭐ Explore my repositories and portfolio to learn more about my projects and development journey.
