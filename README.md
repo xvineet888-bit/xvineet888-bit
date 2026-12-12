@@ -1,133 +1,39 @@
+<h1 align="center">Hi, I'm Vineet Yadav 👋</h1>
+<p align="center"><strong>Computer Science Student · Full-Stack Developer · Python Developer</strong></p>
+<p align="center">
+  <a href="https://vineet-portfolio-two.vercel.app/"><img alt="My portfolio" src="https://img.shields.io/badge/My_Portfolio-151922?style=for-the-badge&logo=vercel&logoColor=white"></a>
+</p>
 
-# Hi, I'm Vineet Yadav 👋
+<img align="right" width="38%" src="./coding.gif" alt="A little robot typing on a laptop under a starry sky">
 
-### Computer Science Student | Full-Stack Developer | Python Developer
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://vineet-portfolio-two.vercel.app/)
+### 🧠 About me
 
-I'm a Computer Science student passionate about building practical, user-focused software applications. My interests include full-stack web development, computer vision, database management, and solving real-world problems through technology.
+- 🎓 I'm a B.Tech student in India, graduating in **2027**.
+- 🍱 I built **MealMate** to help people compare local tiffin services.
+- 👁️ I use **Python and OpenCV** to explore real-time face recognition.
+- 🧩 I've solved **300+ problems on LeetCode**.
 
-- 🎓 Computer Science student
-- 💻 Building full-stack web applications
-- 👁️ Exploring Computer Vision and Artificial Intelligence
-- 🚀 Developing and deploying real-world projects
-- 🌱 Continuously learning and improving my technical skills
+### 🌐 Connect with me
 
-## 🛠️ Technologies & Tools
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vineet18/)
+[![Email](https://img.shields.io/badge/Email-B83B32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vineetyadavv48@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-242938?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xvineet888-bit)
 
-### Programming Languages
+<br clear="both">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 💻 Tech stack
 
-### Frameworks & Libraries
+![HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Python, Flask and OpenCV](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,py,flask,opencv&perline=10)
+<br>
+![PHP, MySQL, SQLite, PostgreSQL, Supabase, Git, GitHub, VS Code and Vercel](https://skillicons.dev/icons?i=php,mysql,sqlite,postgres,supabase,git,github,vscode,vercel&perline=10)
 
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+I also use **NumPy** for image processing and **Chart.js** for dashboards.
 
-### Databases & Development Tools
+## 🚀 Featured projects
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-## 🚀 Featured Projects
-
-
-### 🍱 MealMate
-
-A web platform connecting users with local tiffin service providers and home cooks, making it easier to discover affordable and convenient meal services.
-
-**Key Features:**
-- Meal service discovery
-- Provider listings
-- Pricing comparison
-- User-friendly interface
-
-[🌐 Live Demo](https://meal-mate-mu-six.vercel.app/) | [💻 Source Code](https://github.com/xvineet888-bit/MealMate)
-
-
-
----
-
-### 💪 FitnessPro
-
-A comprehensive full-stack fitness management platform that helps users track workouts, manage nutrition, monitor progress, and connect with a fitness community.
-
-**Key Features:**
-- Workout journal and exercise library
-- Nutrition, calorie and weight tracking
-- Personal records and workout analytics
-- Progress photos and fitness achievements
-- Community, messaging and leaderboards
-- User authentication and administration
-
-**Tech Stack:** PHP, MySQL, JavaScript, Tailwind CSS
-
-[🌐 Live Demo](https://fitness-pro-app.infinityfreeapp.com/) | [💻 Source Code](https://github.com/xvineet888-bit/FitnessPro)
-
----
-
-### 👤 Face Identification System
-
-A computer vision application designed for facial identification using image-based and real-time webcam recognition, supported by an interactive Flask dashboard.
-
-**Key Features:**
-- Image-based facial identification
-- Real-time webcam recognition
-- Recognition history
-- Web-based dashboard
-
-**Tech Stack:** Python, Flask, OpenCV, dlib, NumPy
-
-[💻 Source Code](https://github.com/xvineet888-bit/Facial-Recognition-System)
-
----
-
-### 🎓 Smart Attendance Management System
-
-A comprehensive full-stack academic management platform designed to streamline college attendance, automate administrative tasks, and provide real-time attendance analytics through interactive, role-based dashboards.
-
-**Key Features:**
-- Secure OTP-based and voice-assisted attendance
-- Dedicated admin, teacher and student dashboards
-- Interactive attendance analytics and defaulter reports
-- Student leave applications with proof uploads and approval management
-- Exam scheduling and digital admit card generation
-- Digital student ID cards with QR codes
-- Bulk student registration through CSV
-- Modern responsive UI with light and dark modes
-- Role-based authentication and enhanced security
-- Progressive Web App (PWA) support
-
-**Tech Stack:** PHP, MySQL, JavaScript, HTML5, CSS3, Chart.js, Web Speech API
-
-[💻 Source Code](https://github.com/xvineet888-bit/Smart-Attendance-Management-System)
-
----
-
-## 📌 Areas of Interest
-
-- Full-Stack Web Development
-- Computer Vision & Artificial Intelligence
-- Software Engineering
-- Database Management
-- Product Development
-
-## 📫 Connect With Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://vineet-portfolio-two.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vineet18/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xvineet888-bit)
-
----
-
-⭐ Explore my repositories and portfolio to learn more about my projects and development journey.
+| Project & source code | What you can do | Built with |
+| :--- | :--- | :--- |
+| [**MealMate**](https://github.com/xvineet888-bit/MealMate) · [Live demo ↗](https://meal-mate-mu-six.vercel.app/) | Find local home cooks and tiffin providers, then compare meal plans and prices. | Next.js, TypeScript, Supabase |
+| [**Smart Attendance**](https://github.com/xvineet888-bit/Smart-Attendance-Management-System) | Run live OTP attendance sessions, review leave requests and track attendance across classes. | PHP, MySQL, JavaScript, Chart.js |
+| [**Face Identification System**](https://github.com/xvineet888-bit/Facial-Recognition-System) | Identify faces in photos or a live webcam feed and review matches in a dashboard. | Python, Flask, OpenCV, dlib, NumPy |
+| [**FitnessPro**](https://github.com/xvineet888-bit/FitnessPro) · [Live demo ↗](https://fitness-pro-app.infinityfreeapp.com/) | Log workouts and meals, track weight over time and compare progress photos. | PHP, MySQL, JavaScript, Tailwind CSS |
