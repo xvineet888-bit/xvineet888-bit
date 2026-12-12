@@ -12,6 +12,7 @@ I'm a Computer Science student passionate about building practical, user-focused
 - 🚀 Developing and deploying real-world projects
 - 🌱 Continuously learning and improving my technical skills
 <br clear="both">
+
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
