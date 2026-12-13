@@ -42,6 +42,23 @@ I'm a Computer Science student passionate about building practical, user-focused
 
 ## 🚀 Featured Projects
 
+### 🎬 CineSoul
+
+A movie discovery app that recommends films based on a movie title, a mood, or a plot description. Search for `Us and Them` or `Make me cry` to see recommendations and why each film fits.
+
+**Key Features**
+
+- Similar-film recommendations based on tone, themes, and genre
+- Gemini-powered refinement for mood and story searches
+- Movie details, posters, trailers, and reviews through TMDB
+- Local watchlists, ratings, and reviews with no account required
+
+**Tech Stack** · JavaScript, Node.js, TMDB API, Gemini API, Vercel
+
+[🌐 Live Demo](https://cinesoul-five.vercel.app/)
+
+---
+
 ### 🍱 MealMate
 
 A web platform connecting users with local tiffin service providers and home cooks, making it easier to discover affordable and convenient meal services.
