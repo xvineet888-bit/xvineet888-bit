@@ -58,6 +58,24 @@ A movie discovery app that recommends films based on a movie title, a mood, or a
 [🌐 Live Demo](https://cinesoul-five.vercel.app/)
 
 ---
+### 🎙️ JARVIS — AI-Powered Desktop Assistant
+
+A voice-controlled Windows desktop assistant designed to automate everyday tasks, launch applications, monitor system performance, and provide AI-powered assistance.
+
+**Key Features**
+- Offline voice recognition and wake-word activation
+- Application launching and custom automation routines
+- Gemini-powered AI conversations and coding assistance
+- Real-time CPU, RAM, battery and disk monitoring
+- Smart reminders, focus timers and file management
+- AI-powered screen and file analysis
+- Standalone Windows installer
+
+**Tech Stack:** Python, Tkinter, Vosk, Gemini API, psutil, PyInstaller, GitHub Actions
+
+[🌐 Website](https://jarvis-cinema-site.vercel.app/) | [💻 Source Code](https://github.com/xvineet888-bit/JARVIS) | [⬇️ Download for Windows](https://github.com/xvineet888-bit/JARVIS/releases)
+
+---
 
 ### 🍱 MealMate
 
