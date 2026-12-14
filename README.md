@@ -30,6 +30,7 @@ I'm a Computer Science student passionate about building practical, user-focused
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
 ### Databases & Development Tools
 
@@ -122,6 +123,27 @@ A computer vision application designed for facial identification using image-bas
 **Tech Stack:** Python, Flask, OpenCV, dlib, NumPy
 
 [💻 Source Code](https://github.com/xvineet888-bit/Facial-Recognition-System)
+
+---
+### 👁️ FaceID — FaceNet Recognition System
+
+An advanced open-set face identification system powered by deep learning, featuring real-time facial recognition, an interactive analytics dashboard, and comparative research evaluation of dlib, FaceNet and ArcFace.
+
+**Key Features:**
+- Real-time webcam and image-based facial recognition
+- Multiple-face identification in group photographs
+- MTCNN-based face detection
+- 512-dimensional FaceNet facial embeddings
+- Cosine-distance matching and unknown identity rejection
+- Registered person management and recognition history
+- Interactive dashboard and recognition analytics
+- LFW dataset evaluation and research demonstration
+- Comparative analysis of dlib, FaceNet and ArcFace
+- System backup and restoration
+
+**Tech Stack:** Python, Flask, PyTorch, FaceNet, MTCNN, OpenCV, SQLite, NumPy
+
+[💻 Source Code](https://github.com/xvineet888-bit/FaceID-FaceNet) | [📖 Case Study](https://vineet-portfolio-two.vercel.app/projects/faceid-facenet)
 
 ---
 
